@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:testcodeflutter2/screen/game_screen.dart';
+import 'package:testcodeflutter2/screen/screen1.dart';
 
+// Entry point aplikasi
 void main() {
   runApp(const MyApp());
 }
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: GameScreen(), // Halaman utama
+      home: ScreenOne(), // Halaman pertama
     );
   }
 }
